@@ -1,3 +1,79 @@
+.portfolio-page {
+  width: min(100% - 40px, 1040px);
+  margin: 0 auto;
+  padding: 64px 0;
+}
+
+.page-heading {
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  margin: 0 0 8px;
+  color: #38745f;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.page-heading h1 {
+  margin: 0;
+  color: #20352f;
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.page-intro {
+  margin: 10px 0 0;
+  color: #52635d;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: 16px;
+  align-items: stretch;
+}
+
+.info-card {
+  min-height: 190px;
+  padding: 24px;
+  border: 1px solid #d9e2dd;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #283932;
+}
+
+.info-card:nth-child(3n + 1) {
+  background-color: #f2f7f4;
+}
+
+.card-emoji {
+  display: inline-block;
+  margin-bottom: 14px;
+  font-size: 1.5rem;
+}
+
+.info-card h2 {
+  margin: 0 0 10px;
+  font-size: 1.2rem;
+}
+
+.info-card p {
+  margin: 0;
+  line-height: 1.6;
+}
+
+.info-card .fun-fact,
+.info-card .rating {
+  margin-top: 14px;
+}
+
+@media (max-width: 600px) {
+  .portfolio-page {
+    padding: 40px 0;
+  }
+}
+
 .counter {
   font-size: 16px;
   padding: 5px 10px;
